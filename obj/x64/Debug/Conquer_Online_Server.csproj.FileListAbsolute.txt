@@ -1,0 +1,45 @@
+E:\WidoPrivat\WidoAna!\Wido\bin\Debug\Conquer_Online_Server.exe.config
+E:\WidoPrivat\WidoAna!\Wido\obj\x64\Debug\ResolveAssemblyReference.cache
+E:\WidoPrivat\WidoAna!\Wido\obj\x64\Debug\Conquer_Online_Server.Properties.Resources.resources
+E:\WidoPrivat\WidoAna!\Wido\obj\x64\Debug\GenerateResource.read.1.tlog
+E:\WidoPrivat\WidoAna!\Wido\obj\x64\Debug\GenerateResource.write.1.tlog
+E:\WidoPrivat\WidoAna!\Wido\bin\Debug\Conquer_Online_Server.exe
+E:\WidoPrivat\WidoAna!\Wido\bin\Debug\Conquer_Online_Server.pdb
+E:\WidoPrivat\WidoAna!\Wido\obj\x64\Debug\Conquer_Online_Server.exe
+E:\WidoPrivat\WidoAna!\Wido\obj\x64\Debug\Conquer_Online_Server.pdb
+E:\wido\WidoAna!\Wido\bin\Debug\Conquer_Online_Server.exe.config
+E:\wido\WidoAna!\Wido\obj\x64\Debug\Conquer_Online_Server.exe
+E:\wido\WidoAna!\Wido\obj\x64\Debug\Conquer_Online_Server.pdb
+E:\wido\WidoAna!\Wido\bin\Debug\Conquer_Online_Server.exe
+E:\wido\WidoAna!\Wido\bin\Debug\Conquer_Online_Server.pdb
+E:\wido\WidoAna!\Wido\obj\x64\Debug\ResolveAssemblyReference.cache
+E:\wido\WidoAna!\Wido\obj\x64\Debug\Conquer_Online_Server.Properties.Resources.resources
+E:\wido\WidoAna!\Wido\obj\x64\Debug\GenerateResource.read.1.tlog
+E:\wido\WidoAna!\Wido\obj\x64\Debug\GenerateResource.write.1.tlog
+C:\Users\admin\Desktop\WidoAna!\WidoAna!\Wido\bin\Debug\Conquer_Online_Server.exe.config
+C:\Users\admin\Desktop\WidoAna!\WidoAna!\Wido\obj\x64\Debug\Conquer_Online_Server.exe
+C:\Users\admin\Desktop\WidoAna!\WidoAna!\Wido\obj\x64\Debug\Conquer_Online_Server.pdb
+C:\Users\admin\Desktop\WidoAna!\WidoAna!\Wido\bin\Debug\Conquer_Online_Server.exe
+C:\Users\admin\Desktop\WidoAna!\WidoAna!\Wido\bin\Debug\Conquer_Online_Server.pdb
+C:\Users\admin\Desktop\WidoAna!\WidoAna!\Wido\obj\x64\Debug\ResolveAssemblyReference.cache
+C:\Users\admin\Desktop\WidoAna!\WidoAna!\Wido\obj\x64\Debug\Conquer_Online_Server.Properties.Resources.resources
+C:\Users\admin\Desktop\WidoAna!\WidoAna!\Wido\obj\x64\Debug\GenerateResource.read.1.tlog
+C:\Users\admin\Desktop\WidoAna!\WidoAna!\Wido\obj\x64\Debug\GenerateResource.write.1.tlog
+C:\Users\admin\Desktop\JiangHuWith5792!\WidoAna!\WidoAna!\Wido\bin\Debug\Conquer_Online_Server.exe.config
+C:\Users\admin\Desktop\JiangHuWith5792!\WidoAna!\WidoAna!\Wido\obj\x64\Debug\Conquer_Online_Server.exe
+C:\Users\admin\Desktop\JiangHuWith5792!\WidoAna!\WidoAna!\Wido\obj\x64\Debug\Conquer_Online_Server.pdb
+C:\Users\admin\Desktop\JiangHuWith5792!\WidoAna!\WidoAna!\Wido\bin\Debug\Conquer_Online_Server.exe
+C:\Users\admin\Desktop\JiangHuWith5792!\WidoAna!\WidoAna!\Wido\bin\Debug\Conquer_Online_Server.pdb
+C:\Users\admin\Desktop\JiangHuWith5792!\WidoAna!\WidoAna!\Wido\obj\x64\Debug\ResolveAssemblyReference.cache
+C:\Users\admin\Desktop\JiangHuWith5792!\WidoAna!\WidoAna!\Wido\obj\x64\Debug\Conquer_Online_Server.Properties.Resources.resources
+C:\Users\admin\Desktop\JiangHuWith5792!\WidoAna!\WidoAna!\Wido\obj\x64\Debug\GenerateResource.read.1.tlog
+C:\Users\admin\Desktop\JiangHuWith5792!\WidoAna!\WidoAna!\Wido\obj\x64\Debug\GenerateResource.write.1.tlog
+F:\Mohamed Messi\Mohamed Messi\Messi Full Work\Messi Soruce\Rebrith Co\LastWork1\LastWork1\Diga5792\bin\Debug\Conquer_Online_Server.exe.config
+F:\Mohamed Messi\Mohamed Messi\Messi Full Work\Messi Soruce\Rebrith Co\LastWork1\LastWork1\Diga5792\obj\x64\Debug\Conquer_Online_Server.exe
+F:\Mohamed Messi\Mohamed Messi\Messi Full Work\Messi Soruce\Rebrith Co\LastWork1\LastWork1\Diga5792\obj\x64\Debug\Conquer_Online_Server.pdb
+F:\Mohamed Messi\Mohamed Messi\Messi Full Work\Messi Soruce\Rebrith Co\LastWork1\LastWork1\Diga5792\bin\Debug\Conquer_Online_Server.exe
+F:\Mohamed Messi\Mohamed Messi\Messi Full Work\Messi Soruce\Rebrith Co\LastWork1\LastWork1\Diga5792\bin\Debug\Conquer_Online_Server.pdb
+F:\Mohamed Messi\Mohamed Messi\Messi Full Work\Messi Soruce\Rebrith Co\LastWork1\LastWork1\Diga5792\obj\x64\Debug\ResolveAssemblyReference.cache
+F:\Mohamed Messi\Mohamed Messi\Messi Full Work\Messi Soruce\Rebrith Co\LastWork1\LastWork1\Diga5792\obj\x64\Debug\Conquer_Online_Server.Properties.Resources.resources
+F:\Mohamed Messi\Mohamed Messi\Messi Full Work\Messi Soruce\Rebrith Co\LastWork1\LastWork1\Diga5792\obj\x64\Debug\GenerateResource.read.1.tlog
+F:\Mohamed Messi\Mohamed Messi\Messi Full Work\Messi Soruce\Rebrith Co\LastWork1\LastWork1\Diga5792\obj\x64\Debug\GenerateResource.write.1.tlog
